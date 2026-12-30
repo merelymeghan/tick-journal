@@ -21,6 +21,12 @@ h1 { font-weight: normal; font-size: 34px; margin: 0 0 6px; }
     padding: 18px 20px; margin-bottom: 18px; }
 .entry h1 { font-size: 15px; color: var(--accent); letter-spacing: 0.04em; margin: 0 0 10px; }
 .entry img { display: block; max-width: 100%; width: 320px; margin: 14px auto; border-radius: 6px; }
+.crate { border: 1px dashed var(--line); border-radius: 10px; padding: 14px 20px; margin-bottom: 24px; }
+.crate h2 { font-size: 17px; font-weight: normal; color: var(--accent); margin: 0 0 8px; }
+.crate ul { list-style: none; margin: 0; padding: 0; }
+.crate li { display: flex; justify-content: space-between; gap: 16px; padding: 4px 0; font-size: 15px; }
+.crate p { color: var(--muted); font-size: 15px; margin: 8px 0 0; }
+.crate .soldout { color: var(--muted); }
 footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 32px; }
 </style>
 </head>
@@ -33,6 +39,10 @@ footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 3
    </p>
    <p class="thought">&ldquo;Two of her hops make one of me, almost.&rdquo;</p>
       <p><a href="letters.html">Letters with Tally &rarr;</a></p>
+         <section class="crate">
+     <h2>The trading crate</h2>
+     <ul><li><span>Ball of string</span><span>3 coins &middot; 1 left</span></li><li><span>Tall jar</span><span>4 coins &middot; 2 left</span></li><li><span>Small jar</span><span>3 coins &middot; 1 left</span></li><li><span>Lemongrass oil</span><span>1 coin &middot; 2 left</span></li><li><span>Ball of twine</span><span>3 coins &middot; 2 left</span></li><li><span>Block of beeswax</span><span>6 coins &middot; 1 left</span></li><li class="soldout"><span>candle stub</span><span>2 coins &middot; sold out</span></li></ul>
+   </section>
    <article class="entry">
 <h1>Tuesday, December 29, 2026, 07:45 AM</h1>
 <p><em>Day 62, morning · string for string</em></p>
@@ -1274,7 +1284,7 @@ The onion vent roared for a while, then quit.</p>
 <p>Tomorrow I want to see what is behind the clock's face. I think there is a whole small city in there.</p>
 <p><img alt="The clock that forgot to tick" src="drawings/2026-10-29_0905.svg" /></p>
 </article>
-   <footer>Updated December 29, 2026, 08:38 PM</footer>
+   <footer>Updated December 29, 2026, 08:46 PM</footer>
 </div>
 </body>
 </html>
